@@ -21,3 +21,15 @@ Basic Tweets Sentimental Analysis Model for Covid. I have used libraries such as
   <img src="Screenshot 2026-12-19 195739.png" alt="Dashboard" width="700"/><br>
   <li>Summarize findings: mostly neutral average sentiment, 11 days with strong sentiment deviations, reflecting public emotional responses to COVID-19 events.</li>
 </ul>
+
+<h2>Steps to Download and Run the model</h2>
+<ol>
+  <li>Download Tweets_Sentiment_Analysis.ipynb and tweets_21.csv files</li>
+  <li>Upload both the files in your Co-lab notebook or Kaggle notebook or in the Jupyter notebook</li>
+  <li>Now run all the cells in your notebook. Yeah, it's done! </li>
+</ol>
+<br>
+<br>
+<br>
+<h2>Made with love by Piyush Singh</h2>
+<b><a href="https://www.instagram.com/signature.piyush_?avpt=ZnY1dWVldzA5MzVs">Follow on Insta</a></b>
