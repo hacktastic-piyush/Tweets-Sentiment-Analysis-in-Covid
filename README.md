@@ -12,4 +12,5 @@ Basic Tweets Sentimental Analysis Model for Covid. I have used libraries such as
   <li>Use TextBlob to assign polarity scores to tweets, ranging from -1 (negative) to +1 (positive).</li>
   <li>Aggregate daily average sentiment scores and plot time series with markers for key events like WHO pandemic declaration and India’s lockdown.</li>
   <li>Identify sudden sentiment shifts using rolling statistics and z-scores to flag days with significant emotional changes.</li>
+  <img src="Screenshot 2026-12-19 195626.png" alt="Dashboard" width="1000"/><br>
 </ul>
